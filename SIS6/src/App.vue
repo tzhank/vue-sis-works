@@ -1,0 +1,13 @@
+<template>
+  <div class="container">
+    <router-view />
+  </div>
+</template>
+
+<style>
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+</style>
